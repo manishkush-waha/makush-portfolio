@@ -1,0 +1,68 @@
+---
+// import Logo from "../assets/"
+---
+
+<header>
+    <div class="h-head">
+        <div class="h-part-1"></div>
+        <div class="h-part-2">
+            <ul>
+                <a href="/">Home</a>
+                <a href="/about/">About</a>
+                <a href="/house-painters-melbourne/">Service</a>
+                <a href="/contact/">Contact</a>
+                <a href="/request-a-quote/">Request A Quote</a>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<style>
+    header {
+        display: flex;
+        margin-bottom: 20px;
+    }
+    
+    .h-head {
+        margin: 0;
+        width: 100%;
+        padding: 10px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: aquamarine;
+        border-radius: 0px 0px 20px 20px;
+        box-shadow: 5px 2px 20px gray;
+    }
+
+    .h-part-1 {
+        width: 80px;
+        height: 80px;
+        display: flex;
+        justify-items: center;
+        background-color: gray;
+        border-radius: 50%;
+        border: 2px solid black;
+    }
+
+    .h-part-2 > ul {
+        display: flex;
+        justify-content: end;
+        justify-items: center;
+        gap: 20px;
+    }
+
+    a {
+        text-decoration: none;
+        cursor: pointer;
+        background-color: inherit;
+        color: inherit;
+        border-radius: 5px;
+        padding: 15px 30px;
+        background-color: orange;
+    }
+
+    .h-part-2 > a:hover {
+        background-color: rgb(255, 236, 199);
+    }
+</style>
